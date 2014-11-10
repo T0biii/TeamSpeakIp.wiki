@@ -1,4 +1,4 @@
-`# Plugin by itzTobi_!
+# Plugin by itzTobi_!
 # Change at your own risk
 messages:
   reload: "\xa73Reload Erfolgreich!"
@@ -47,4 +47,3 @@ effect:
   SUSPEND: false
   TILECRACK: false
   TOWN_AURA: false
-`
