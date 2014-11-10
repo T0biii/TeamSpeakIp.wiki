@@ -1,19 +1,19 @@
-` Plugin by itzTobi_!
- Change at your own risk
-messages:
+# Plugin by itzTobi_!
+# Change at your own risk
+##messages:
   reload: "\xa73Reload Erfolgreich!"
   ts3: "\xa73TeamSpeak3: \xa76TobiasTheBest.de"
   konsole: "Dieser Befehl kann nur von einen Spieler ausgef\xfcrt werden!"
   no-permission: "Du Hast keine Rechte daf\xfcr"
   ip: 82.135.118.38:9987
-options:
+##options:
   effects: true
   sounds: true
   Metrics: true
   update-check: true
   updateinfo: true
   Titels: true
-effect:
+##effect:
   AIR_BUBBLE: false
   ANGRY_VILLAGER: false
   CLOUD: false
@@ -47,4 +47,3 @@ effect:
   SUSPEND: false
   TILECRACK: false
   TOWN_AURA: false
-`
