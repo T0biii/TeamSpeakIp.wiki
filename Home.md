@@ -1,5 +1,5 @@
-# Plugin by itzTobi_!
-# Change at your own risk
+` Plugin by itzTobi_!
+ Change at your own risk
 messages:
   reload: "\xa73Reload Erfolgreich!"
   ts3: "\xa73TeamSpeak3: \xa76TobiasTheBest.de"
@@ -47,3 +47,4 @@ effect:
   SUSPEND: false
   TILECRACK: false
   TOWN_AURA: false
+`
