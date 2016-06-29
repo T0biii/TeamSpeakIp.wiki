@@ -15,7 +15,7 @@ Change at your own risk
   * port: 9987
   * queryport: 10011
   * querylogin:
-     * name: serveradmin
+    * name: serveradmin
     * pw: YOUR_QUERY_PASSWORD
 
 ##options:
